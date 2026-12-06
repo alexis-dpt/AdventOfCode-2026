@@ -1,1 +1,1 @@
-# AdventOfCode-2026
+# AdventOfCode 2026
